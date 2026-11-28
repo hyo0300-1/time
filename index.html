@@ -41,17 +41,12 @@
   }
 
   /* ── header ── */
-  .brand{display:flex;align-items:center;gap:8px}
-  .seal{
-    width:26px;height:26px;border-radius:5px;
-    background:var(--red);color:#fff;
-    font-size:10px;font-weight:700;letter-spacing:.2px;
-    display:flex;align-items:center;justify-content:center;
-    line-height:1.05;text-align:center;flex:0 0 auto;
-    box-shadow:0 1px 2px rgba(179,34,42,.25);
+  .brand{display:flex;align-items:center;gap:10px;min-height:30px}
+  .brand-logo{display:block;height:30px;width:auto;flex:0 0 auto}
+  .brand-sub{
+    font-size:11px;color:var(--muted);letter-spacing:1.2px;margin-left:auto;
+    align-self:flex-end;padding-bottom:3px;
   }
-  .brand-name{font-size:14px;font-weight:700;letter-spacing:-.2px;color:var(--purple)}
-  .brand-sub{font-size:11px;color:var(--muted);letter-spacing:.4px;margin-left:auto}
 
   h1{
     margin:14px 0 5px;
@@ -222,8 +217,7 @@
   <!-- ══ 설문 화면 ══ -->
   <main id="form">
     <div class="brand">
-      <div class="seal">匪懈</div>
-      <div class="brand-name">비해당 학원</div>
+      <img class="brand-logo" src="logo.png" width="663" height="182" alt="비해당 匪懈堂">
       <div class="brand-sub">국어</div>
     </div>
 
@@ -243,7 +237,7 @@
     <div class="fields">
       <div class="field" id="nameField">
         <label for="student-name">학생 이름<span class="req">*</span></label>
-        <input type="text" id="student-name" placeholder="예) 김선우" autocomplete="name" enterkeyhint="done">
+        <input type="text" id="student-name" placeholder="예) 김원주" autocomplete="name" enterkeyhint="done">
         <p class="err">학생 이름을 입력해 주세요.</p>
       </div>
 
@@ -255,7 +249,7 @@
       <button type="button" class="submit" id="submit">제출하기</button>
     </div>
 
-    <p class="foot">비해당 학원 · 匪懈堂<br>입력하신 내용은 시간 배정 목적으로만 사용됩니다.</p>
+    <p class="foot">비해당 학원 · 국어<br>입력하신 내용은 시간 배정 목적으로만 사용됩니다.</p>
   </main>
 
   <!-- ══ 완료 화면 ══ -->
@@ -274,7 +268,7 @@
     </div>
 
     <button type="button" class="again" id="again">내용 다시 작성하기</button>
-    <p class="foot">비해당 학원 · 匪懈堂</p>
+    <p class="foot">비해당 학원 · 국어</p>
   </section>
 
 </div>
